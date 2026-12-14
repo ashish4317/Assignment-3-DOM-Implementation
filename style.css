@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+h1 { margin: 0 0 24px; font-size: 2.2rem; }
+
+.boxes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.box {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #222;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  background: #fff;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.25s, transform 0.15s;
+}
+.box:hover { transform: translateY(-3px); }
+.box.filled { color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+
+.hint { margin: 14px 0 24px; font-size: 0.9rem; color: #555; }
+
+.greet-row { display: flex; gap: 10px; }
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 2px solid #222;
+  border-radius: 8px;
+}
+
+button {
+  padding: 12px 22px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: #1d4ed8;
+  border: 2px solid #1d4ed8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover { background: #1e40af; }
+
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+@media (max-width: 420px) {
+  .greet-row { flex-direction: column; }
+}
+
+/* yellow is light, so keep its text dark to stay readable */
+.box[data-color="yellow"].filled { color: #222; text-shadow: none; }

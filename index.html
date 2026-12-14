@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 3 - DOM Implementation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1 id="greeting">Hello</h1>
+
+    <div class="boxes">
+      <div class="box" data-color="red">red</div>
+      <div class="box" data-color="blue">blue</div>
+      <div class="box" data-color="green">green</div>
+      <div class="box" data-color="yellow">yellow</div>
+    </div>
+    <p class="hint">Click a box to fill it with its colour. Click again to clear it.</p>
+
+    <div class="greet-row">
+      <label for="nameInput" class="sr-only">Your name</label>
+      <input type="text" id="nameInput" placeholder="Enter your name" maxlength="40">
+      <button type="button" id="greetBtn">Greet</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
