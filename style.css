@@ -1,5 +1,16 @@
 * { box-sizing: border-box; }
 
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef2f7;
+  color: #222;
+}
 
 .card {
   width: 100%;
@@ -73,5 +84,5 @@ button:hover { background: #1e40af; }
   .greet-row { flex-direction: column; }
 }
 
-/* yellow is light, so keep its text dark to stay readable */
+
 .box[data-color="yellow"].filled { color: #222; text-shadow: none; }
